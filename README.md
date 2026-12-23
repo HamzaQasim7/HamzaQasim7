@@ -3,7 +3,7 @@
 <img src="https://komarev.com/ghpvc/?username=HamzaQasim7&label=Profile+Views&color=0e75b6&style=flat" />
 
 # Hamza Qasim
-**Senior Flutter Developer · Full-Stack Engineer · AI Builder**
+**Senior Application Developer · Full-Stack Engineer · AI Builder**
 
 *Building production-grade mobile apps and AI-powered tools from architecture to App Store.*
 
@@ -18,7 +18,7 @@
 
 ## What I Do
 
-I design and ship scalable Flutter applications with a strong emphasis on **Clean Architecture**, **privacy-first principles**, and **Apple-level UI polish**. I've taken products from idea to production, handling architecture, backend integration, and deployment end-to-end.
+I design and ship scalable applications with a strong emphasis on **Clean Architecture**, **privacy-first principles**, and **Apple-level UI polish**. I've taken products from idea to production, handling architecture, backend integration, and deployment end-to-end.
 
 Currently building **Reple AI**, a context-aware AI communication coach for freelancers and agency owners, operating on a BYOK (Bring Your Own Key) model with zero data collection.
 
